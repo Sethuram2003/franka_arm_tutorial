@@ -28,14 +28,14 @@ import atexit
 # Default values
 defaults = {
     "isaac_sim_version": "6.0.1",
-    "isaac_sim_path": "/home/gautham/isaacsim",
-    "use_internal_libs": True,
+    "isaac_sim_path": "",
+    "use_internal_libs": False,
     "dds_type": "",
     "gui": "",
     "standalone": "",
     "play_sim_on_start": False,
     "ros_distro_var": "jazzy",
-    "ros_installation_path": "/opt/ros/jazzy,/home/gautham/ros2_jazzy_ws/install",
+    "ros_installation_path": "",
     "headless": "",
     "custom_args": "",
     "exclude_install_path": "",
